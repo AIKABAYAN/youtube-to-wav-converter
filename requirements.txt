@@ -1,4 +1,10 @@
-pyperclip
-yt-dlp
-moviepy
-demucs
+pyperclip>=1.8.2
+yt-dlp>=2025.9.5
+moviepy>=1.0.3
+demucs>=4.0.0
+torch>=2.4.0
+torchaudio>=2.4.0
+numpy>=1.24.3
+scipy>=1.10.1
+setuptools>=68.0.0
+wheel>=0.41.0
