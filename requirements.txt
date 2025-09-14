@@ -1,0 +1,4 @@
+pyperclip
+yt-dlp
+moviepy
+demucs
